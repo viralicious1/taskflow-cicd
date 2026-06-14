@@ -1,0 +1,38 @@
+name: CI
+
+on:
+  pull_request:
+    branches:
+      - develop
+
+jobs:
+  build-and-push:
+    name: Build and Push Docker Image
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Docker Hub login
+        uses: docker/login-action@v3
+        with:
+          username: ${{ secrets.DOCKERHUB_USERNAME }}
+          password: ${{ secrets.DOCKERHUB_TOKEN }}
+
+      - name: Set Docker image name
+        run: echo "IMAGE_NAME=${{ secrets.DOCKERHUB_USERNAME }}/taskflow-cicd" >> "$GITHUB_ENV"
+
+      - name: Build Docker image
+        run: |
+          SHORT_SHA="${GITHUB_SHA::7}"
+          docker build \
+            -t "$IMAGE_NAME:latest" \
+            -t "$IMAGE_NAME:$SHORT_SHA" \
+            .
+
+      - name: Push Docker image
+        run: |
+          SHORT_SHA="${GITHUB_SHA::7}"
+          docker push "$IMAGE_NAME:latest"
+          docker push "$IMAGE_NAME:$SHORT_SHA"

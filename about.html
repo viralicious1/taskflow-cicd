@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaskFlow | About</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <div>
+        <h1>TaskFlow</h1>
+        <p class="tagline">About and help guide</p>
+      </div>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Dashboard</a>
+        <a href="add-task.html">Add Task</a>
+        <a href="task-list.html">Task List</a>
+        <a href="task-detail.html">Task Detail</a>
+        <a class="active" href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="content-card">
+      <p class="eyebrow">Help</p>
+      <h2>About TaskFlow</h2>
+      <p>
+        TaskFlow is a simple task-management application created for the CI/CD Pipeline
+        Integration assignment. It demonstrates how a static web application can be
+        containerized with Docker, tested through GitHub Actions CI, and deployed
+        automatically to Render through a CD workflow.
+      </p>
+
+      <h3>How to Use TaskFlow</h3>
+      <ol class="guide-list">
+        <li>Open the Dashboard to view task summary counts and quick navigation links.</li>
+        <li>Use the Add Task page to enter a task title, description, due date, and priority.</li>
+        <li>Visit the Task List page to see tasks in a table and use the filter buttons.</li>
+        <li>Open the Task Detail page to view full information about a selected task.</li>
+        <li>Use the About page whenever you need a short help guide.</li>
+      </ol>
+
+      <h3>CI/CD Purpose</h3>
+      <p>
+        Each team member works on a feature branch and opens a pull request to develop.
+        The CI workflow builds and pushes a Docker image. After approval and merge, the
+        CD workflow triggers deployment to Render.
+      </p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 TaskFlow CI/CD Assignment</p>
+  </footer>
+</body>
+</html>

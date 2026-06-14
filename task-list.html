@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaskFlow | Task List</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <div>
+        <h1>TaskFlow</h1>
+        <p class="tagline">View all project tasks</p>
+      </div>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Dashboard</a>
+        <a href="add-task.html">Add Task</a>
+        <a class="active" href="task-list.html">Task List</a>
+        <a href="task-detail.html">Task Detail</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="content-card">
+      <p class="eyebrow">Tasks</p>
+      <h2>Task List</h2>
+      <p>Use the filter buttons to view all, pending, or completed tasks.</p>
+
+      <div class="filter-buttons" aria-label="Task filters">
+        <button class="filter active">All</button>
+        <button class="filter">Pending</button>
+        <button class="filter">Completed</button>
+      </div>
+
+      <div class="table-wrapper">
+        <table>
+          <thead>
+            <tr>
+              <th>Title</th>
+              <th>Due Date</th>
+              <th>Priority</th>
+              <th>Status</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Design dashboard page</td>
+              <td>2026-06-18</td>
+              <td><span class="badge high">High</span></td>
+              <td><span class="status pending">Pending</span></td>
+            </tr>
+            <tr>
+              <td>Create Dockerfile</td>
+              <td>2026-06-19</td>
+              <td><span class="badge medium">Medium</span></td>
+              <td><span class="status completed">Completed</span></td>
+            </tr>
+            <tr>
+              <td>Configure GitHub Actions CI</td>
+              <td>2026-06-20</td>
+              <td><span class="badge high">High</span></td>
+              <td><span class="status pending">Pending</span></td>
+            </tr>
+            <tr>
+              <td>Deploy application to Render</td>
+              <td>2026-06-21</td>
+              <td><span class="badge low">Low</span></td>
+              <td><span class="status completed">Completed</span></td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 TaskFlow CI/CD Assignment</p>
+  </footer>
+</body>
+</html>

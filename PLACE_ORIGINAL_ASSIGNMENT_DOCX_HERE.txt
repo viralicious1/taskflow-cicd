@@ -1,0 +1,2 @@
+Place the original Assignment_04_Spring2026.docx file in the repository root before final submission.
+The assignment requires the .docx question paper to be versioned in the repo root and filled by all group members.

@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaskFlow | Task Detail</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <div>
+        <h1>TaskFlow</h1>
+        <p class="tagline">Detailed task information</p>
+      </div>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Dashboard</a>
+        <a href="add-task.html">Add Task</a>
+        <a href="task-list.html">Task List</a>
+        <a class="active" href="task-detail.html">Task Detail</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="content-card task-detail-card">
+      <p class="eyebrow">Selected Task</p>
+      <h2>Configure GitHub Actions CI</h2>
+
+      <dl class="detail-list">
+        <div>
+          <dt>Description</dt>
+          <dd>Create a CI workflow that runs on pull requests to the develop branch, builds the Docker image, tags it, and pushes it to Docker Hub.</dd>
+        </div>
+        <div>
+          <dt>Due Date</dt>
+          <dd>2026-06-20</dd>
+        </div>
+        <div>
+          <dt>Priority</dt>
+          <dd><span class="badge high">High</span></dd>
+        </div>
+        <div>
+          <dt>Status</dt>
+          <dd><span class="status pending">Pending</span></dd>
+        </div>
+      </dl>
+
+      <div class="action-row">
+        <button class="btn" type="button">Mark as Complete</button>
+        <button class="btn danger" type="button">Delete Task</button>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 TaskFlow CI/CD Assignment</p>
+  </footer>
+</body>
+</html>

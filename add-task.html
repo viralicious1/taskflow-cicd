@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TaskFlow | Add Task</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <div>
+        <h1>TaskFlow</h1>
+        <p class="tagline">Add and manage tasks easily</p>
+      </div>
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="index.html">Dashboard</a>
+        <a class="active" href="add-task.html">Add Task</a>
+        <a href="task-list.html">Task List</a>
+        <a href="task-detail.html">Task Detail</a>
+        <a href="about.html">About</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="content-card">
+      <p class="eyebrow">Create Task</p>
+      <h2>Add a New Task</h2>
+      <p>Fill in the details below to create a new task for your project.</p>
+
+      <form class="task-form" action="#" method="post">
+        <label for="title">Task Title</label>
+        <input id="title" name="title" type="text" placeholder="Example: Complete CI workflow" required />
+
+        <label for="description">Description</label>
+        <textarea id="description" name="description" rows="5" placeholder="Write a short task description..." required></textarea>
+
+        <div class="form-row">
+          <div>
+            <label for="due-date">Due Date</label>
+            <input id="due-date" name="due-date" type="date" required />
+          </div>
+
+          <div>
+            <label for="priority">Priority</label>
+            <select id="priority" name="priority" required>
+              <option value="">Select priority</option>
+              <option value="high">High</option>
+              <option value="medium">Medium</option>
+              <option value="low">Low</option>
+            </select>
+          </div>
+        </div>
+
+        <button class="btn" type="submit">Save Task</button>
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 TaskFlow CI/CD Assignment</p>
+  </footer>
+</body>
+</html>
